@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Agenda</title>
+    <input type="time" id="champ-heure">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mon Agenda de la semaine</h1>
+
+    <div class="formulaire">
+        <input type="text" id="champ-titre" placeholder="Titre (ex: Cours de Maths)">
+
+        <select id="champ-jour">
+            <option value="Lundi">Lundi</option>
+            <option value="Mardi">Mardi</option>
+            <option value="Mercredi">Mercredi</option>
+            <option value="Jeudi">Jeudi</option>
+            <option value="Vendredi">Vendredi</option>
+            <option value="Samedi">Samedi</option>
+            <option value="Dimanche">Dimanche</option>
+        </select>
+
+        <select id="champ-categorie">
+            <option value="cours">Cours</option>
+            <option value="tache">Tâche perso</option>
+            <option value="travail">Travail</option>
+        </select>
+
+        <button id="bouton-ajouter">Ajouter</button>
+    </div>
+
+    <div class="grille-semaine" id="grille-semaine"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
